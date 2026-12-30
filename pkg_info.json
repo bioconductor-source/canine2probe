@@ -1,0 +1,8 @@
+{
+  "filename": "canine2probe_2.18.0.tar.gz",
+  "maintainer": "Bioconductor Package Maintainer <maintainer@bioconductor.org>",
+  "package": "canine2probe",
+  "source_ver": "src/contrib/canine2probe_2.18.0.tar.gz",
+  "url": "https://bioconductor.org/packages/devel/data/annotation/src/contrib/canine2probe_2.18.0.tar.gz",
+  "version": "2.18.0"
+}
